@@ -1,0 +1,21 @@
+# --- Ignorar archivos de sistema y temporales ---
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+# --- Ignorar carpetas del cliente local ---
+essential/
+modernfix/
+saves/
+shaderpacks/
+resourcepacks/
+# --- Ignorar los mods pesados (se reconstruyen con el manifest) ---
+mods/
+# --- Permitir explícitamente configuraciones, datapacks y metadatos ---
+!config/
+!datapacks/
+!defaultconfigs/
+!manifest.json
+!modlist.html
+!.curseclient
+!minecraftinstance.json
